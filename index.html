@@ -1,0 +1,2355 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_084c5f9d51b4fdfecb49f0c4af1fe06d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_084c5f9d51b4fdfecb49f0c4af1fe06d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_084c5f9d51b4fdfecb49f0c4af1fe06d = L.map(
+                "map_084c5f9d51b4fdfecb49f0c4af1fe06d",
+                {
+                    center: [20.0, 0.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 2,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_421466667091ca447aef47ccffa36f07 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_421466667091ca447aef47ccffa36f07.addTo(map_084c5f9d51b4fdfecb49f0c4af1fe06d);
+        
+    
+            var marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_6d7e3d7a69a75628a9417b381d922f61 = L.marker(
+                [52.0102, 4.7084],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_dbaa28d915355f6c638d5613fcf8a090 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_74f19db33f3e6c912d3a0a4840970ebc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_18dd2fe27136fe22f320c8ca60afb59c = $(`<div id="html_18dd2fe27136fe22f320c8ca60afb59c" style="width: 100.0%; height: 100.0%;"><b>IGRAC - Groundwater & Climate</b><br>Global monitoring, MAR, climate change impacts. Netherlands.</div>`)[0];
+                popup_74f19db33f3e6c912d3a0a4840970ebc.setContent(html_18dd2fe27136fe22f320c8ca60afb59c);
+            
+        
+
+        marker_6d7e3d7a69a75628a9417b381d922f61.bindPopup(popup_74f19db33f3e6c912d3a0a4840970ebc)
+        ;
+
+        
+    
+    
+                marker_6d7e3d7a69a75628a9417b381d922f61.setIcon(icon_dbaa28d915355f6c638d5613fcf8a090);
+            
+    
+            var marker_0c9a231d58d9ade01b1af818419b24f3 = L.marker(
+                [48.8566, 2.3522],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_f48ebe856e6801e5021bb11de64138a0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e74eb05b1e5d5f4ffe7356e7a6339d32 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_65312ad14e8b32c84357c76c2594ec28 = $(`<div id="html_65312ad14e8b32c84357c76c2594ec28" style="width: 100.0%; height: 100.0%;"><b>GRAPHIC (UNESCO)</b><br>Global knowledge sharing on groundwater & climate.</div>`)[0];
+                popup_e74eb05b1e5d5f4ffe7356e7a6339d32.setContent(html_65312ad14e8b32c84357c76c2594ec28);
+            
+        
+
+        marker_0c9a231d58d9ade01b1af818419b24f3.bindPopup(popup_e74eb05b1e5d5f4ffe7356e7a6339d32)
+        ;
+
+        
+    
+    
+                marker_0c9a231d58d9ade01b1af818419b24f3.setIcon(icon_f48ebe856e6801e5021bb11de64138a0);
+            
+    
+            var marker_cddbdf504587e70b0a9498560a6a79a0 = L.marker(
+                [48.1351, 11.582],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_4b184a0724f4f7b1806fc7f0318307ad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3adeefe5d6414ff60a5e6a18705b837d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a7638ec3f639cf4fb48081c974500e5b = $(`<div id="html_a7638ec3f639cf4fb48081c974500e5b" style="width: 100.0%; height: 100.0%;"><b>G3P Project</b><br>GRACE-based global groundwater storage mapping.</div>`)[0];
+                popup_3adeefe5d6414ff60a5e6a18705b837d.setContent(html_a7638ec3f639cf4fb48081c974500e5b);
+            
+        
+
+        marker_cddbdf504587e70b0a9498560a6a79a0.bindPopup(popup_3adeefe5d6414ff60a5e6a18705b837d)
+        ;
+
+        
+    
+    
+                marker_cddbdf504587e70b0a9498560a6a79a0.setIcon(icon_4b184a0724f4f7b1806fc7f0318307ad);
+            
+    
+            var marker_176145d219ca5c15c4560286dda82753 = L.marker(
+                [60.1695, 24.9354],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_9880fc06e4056376957806350f40def2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a2126c7119b50772d08d7dd1880bab26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e61fd3eeaa4418ff7e7a46ca58743f9e = $(`<div id="html_e61fd3eeaa4418ff7e7a46ca58743f9e" style="width: 100.0%; height: 100.0%;"><b>GTK Hydrogeology</b><br>Groundwater & recharge research. Finland.</div>`)[0];
+                popup_a2126c7119b50772d08d7dd1880bab26.setContent(html_e61fd3eeaa4418ff7e7a46ca58743f9e);
+            
+        
+
+        marker_176145d219ca5c15c4560286dda82753.bindPopup(popup_a2126c7119b50772d08d7dd1880bab26)
+        ;
+
+        
+    
+    
+                marker_176145d219ca5c15c4560286dda82753.setIcon(icon_9880fc06e4056376957806350f40def2);
+            
+    
+            var marker_7454b050fb63567e74498a64e7786417 = L.marker(
+                [-33.9173, 151.2313],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_b07d2d2f34355ac5cf1ff9e1d6e257d2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9c42eef6b27effc57ae33190996a5f03 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_77e8928ad1d2cdb44eaf2fcf9d497d70 = $(`<div id="html_77e8928ad1d2cdb44eaf2fcf9d497d70" style="width: 100.0%; height: 100.0%;"><b>RECHARGE (UTS)</b><br>Asia-Pacific groundwater equity & resilience.</div>`)[0];
+                popup_9c42eef6b27effc57ae33190996a5f03.setContent(html_77e8928ad1d2cdb44eaf2fcf9d497d70);
+            
+        
+
+        marker_7454b050fb63567e74498a64e7786417.bindPopup(popup_9c42eef6b27effc57ae33190996a5f03)
+        ;
+
+        
+    
+    
+                marker_7454b050fb63567e74498a64e7786417.setIcon(icon_b07d2d2f34355ac5cf1ff9e1d6e257d2);
+            
+    
+            var marker_a77080618c1653f35b12186ecfbcb522 = L.marker(
+                [9.145, 40.4897],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_9e067a0caf278f5bd295c313d24c6b9d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_46d5ddcdce39e539d167b8b27b3b7dae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1d36708b24868d15b97710245bca0ed2 = $(`<div id="html_1d36708b24868d15b97710245bca0ed2" style="width: 100.0%; height: 100.0%;"><b>Horn of Africa Resilience</b><br>Groundwater access & climate adaptation.</div>`)[0];
+                popup_46d5ddcdce39e539d167b8b27b3b7dae.setContent(html_1d36708b24868d15b97710245bca0ed2);
+            
+        
+
+        marker_a77080618c1653f35b12186ecfbcb522.bindPopup(popup_46d5ddcdce39e539d167b8b27b3b7dae)
+        ;
+
+        
+    
+    
+                marker_a77080618c1653f35b12186ecfbcb522.setIcon(icon_9e067a0caf278f5bd295c313d24c6b9d);
+            
+    
+            var marker_e4a9e2ad84c5830a6ba5805397c3ae4d = L.marker(
+                [51.5074, -0.1278],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_ad25b901e059538ac36d3bb3b562c70d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_87500f05f06de93a0ef012c35ff94ade = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d72da2e4b3ba8e3deca4ea89136485aa = $(`<div id="html_d72da2e4b3ba8e3deca4ea89136485aa" style="width: 100.0%; height: 100.0%;"><b>BGS Africa Project</b><br>Aquifer resilience in rural Africa.</div>`)[0];
+                popup_87500f05f06de93a0ef012c35ff94ade.setContent(html_d72da2e4b3ba8e3deca4ea89136485aa);
+            
+        
+
+        marker_e4a9e2ad84c5830a6ba5805397c3ae4d.bindPopup(popup_87500f05f06de93a0ef012c35ff94ade)
+        ;
+
+        
+    
+    
+                marker_e4a9e2ad84c5830a6ba5805397c3ae4d.setIcon(icon_ad25b901e059538ac36d3bb3b562c70d);
+            
+    
+            var marker_8dac4c8a7bda87e4b342668ab6261b75 = L.marker(
+                [-18.9244, 29.8131],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_265cca833dc9959dda0c0e4e08eaa8ee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_176ac3bf569aba9d476ec31e123fa7cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34e88e49cec59a10de56103355f534bc = $(`<div id="html_34e88e49cec59a10de56103355f534bc" style="width: 100.0%; height: 100.0%;"><b>UNESCO Zimbabwe</b><br>Groundwater for rural resilience.</div>`)[0];
+                popup_176ac3bf569aba9d476ec31e123fa7cf.setContent(html_34e88e49cec59a10de56103355f534bc);
+            
+        
+
+        marker_8dac4c8a7bda87e4b342668ab6261b75.bindPopup(popup_176ac3bf569aba9d476ec31e123fa7cf)
+        ;
+
+        
+    
+    
+                marker_8dac4c8a7bda87e4b342668ab6261b75.setIcon(icon_265cca833dc9959dda0c0e4e08eaa8ee);
+            
+    
+            var marker_a30636884e9bb274c9bdad4f8d502ec3 = L.marker(
+                [35.6762, 139.6503],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_f047617beff0d08f444ea00d0855ada8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_455625bcd0c2bf676f3eb06f8a369e59 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e07c4f503889d149c4fb6ab1f466b29a = $(`<div id="html_e07c4f503889d149c4fb6ab1f466b29a" style="width: 100.0%; height: 100.0%;"><b>APN Asia Resilience</b><br>Groundwater & development in Asian cities.</div>`)[0];
+                popup_455625bcd0c2bf676f3eb06f8a369e59.setContent(html_e07c4f503889d149c4fb6ab1f466b29a);
+            
+        
+
+        marker_a30636884e9bb274c9bdad4f8d502ec3.bindPopup(popup_455625bcd0c2bf676f3eb06f8a369e59)
+        ;
+
+        
+    
+    
+                marker_a30636884e9bb274c9bdad4f8d502ec3.setIcon(icon_f047617beff0d08f444ea00d0855ada8);
+            
+    
+            var marker_60a823c065d68a1621857e6bb5c71a2b = L.marker(
+                [53.3498, -6.2603],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_eff565293f8b4d17c9c8f6b69037ba82 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3252789778371178f147c034289c9d9b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e979f8174cbc0d00fdbfab00c1368620 = $(`<div id="html_e979f8174cbc0d00fdbfab00c1368620" style="width: 100.0%; height: 100.0%;"><b>GWClimate Ireland</b><br>Impacts of climate on Irish aquifers.</div>`)[0];
+                popup_3252789778371178f147c034289c9d9b.setContent(html_e979f8174cbc0d00fdbfab00c1368620);
+            
+        
+
+        marker_60a823c065d68a1621857e6bb5c71a2b.bindPopup(popup_3252789778371178f147c034289c9d9b)
+        ;
+
+        
+    
+    
+                marker_60a823c065d68a1621857e6bb5c71a2b.setIcon(icon_eff565293f8b4d17c9c8f6b69037ba82);
+            
+    
+            var marker_93067a793f6264e99bbe59ba6196aaab = L.marker(
+                [48.5734, 7.7521],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_22ec1171d07166c02b87b899d16deac5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6789dd724eba6facf9187527f7aa7b61 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_646402f712a97180d6b2e52e4a3712ae = $(`<div id="html_646402f712a97180d6b2e52e4a3712ae" style="width: 100.0%; height: 100.0%;"><b>GRETA Upper Rhine</b><br>France/Germany aquifer modeling.</div>`)[0];
+                popup_6789dd724eba6facf9187527f7aa7b61.setContent(html_646402f712a97180d6b2e52e4a3712ae);
+            
+        
+
+        marker_93067a793f6264e99bbe59ba6196aaab.bindPopup(popup_6789dd724eba6facf9187527f7aa7b61)
+        ;
+
+        
+    
+    
+                marker_93067a793f6264e99bbe59ba6196aaab.setIcon(icon_22ec1171d07166c02b87b899d16deac5);
+            
+    
+            var marker_2bbfa7aa814e8f41bccb00b27b83f4af = L.marker(
+                [50.1109, 8.6821],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_9e3212bb370563cb92ea0e09bcabbc52 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2bd344d0a1e55c592e0c89ce7271ed0f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b57fcd3c0eef2c78348f62532b6927c3 = $(`<div id="html_b57fcd3c0eef2c78348f62532b6927c3" style="width: 100.0%; height: 100.0%;"><b>MAR2PROTECT EU</b><br>AI for MAR under climate change.</div>`)[0];
+                popup_2bd344d0a1e55c592e0c89ce7271ed0f.setContent(html_b57fcd3c0eef2c78348f62532b6927c3);
+            
+        
+
+        marker_2bbfa7aa814e8f41bccb00b27b83f4af.bindPopup(popup_2bd344d0a1e55c592e0c89ce7271ed0f)
+        ;
+
+        
+    
+    
+                marker_2bbfa7aa814e8f41bccb00b27b83f4af.setIcon(icon_9e3212bb370563cb92ea0e09bcabbc52);
+            
+    
+            var marker_bd30a14f2ba881dd38b02fe577ab9bce = L.marker(
+                [53.3331, -6.2489],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_5fd016c185943f2cb573bf0041667df8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8ce90c6fdcc7ef05a072c236ee1e94ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d0be90928d4eb22761e9d5670e7aa7bf = $(`<div id="html_d0be90928d4eb22761e9d5670e7aa7bf" style="width: 100.0%; height: 100.0%;"><b>TU Dublin</b><br>AI models for climate-groundwater link.</div>`)[0];
+                popup_8ce90c6fdcc7ef05a072c236ee1e94ba.setContent(html_d0be90928d4eb22761e9d5670e7aa7bf);
+            
+        
+
+        marker_bd30a14f2ba881dd38b02fe577ab9bce.bindPopup(popup_8ce90c6fdcc7ef05a072c236ee1e94ba)
+        ;
+
+        
+    
+    
+                marker_bd30a14f2ba881dd38b02fe577ab9bce.setIcon(icon_5fd016c185943f2cb573bf0041667df8);
+            
+    
+            var marker_ae7e76c9a1c80a1597bf81b72ed33f5b = L.marker(
+                [51.9692, 5.6652],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_37a87ae57e704cbb758f5574e4afce9a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e4e198819dde12bb514f47797cd8379 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ea467cb631211f962ec9ae9fe3561ba = $(`<div id="html_8ea467cb631211f962ec9ae9fe3561ba" style="width: 100.0%; height: 100.0%;"><b>Wageningen</b><br>Groundwater-climate-crop modeling.</div>`)[0];
+                popup_9e4e198819dde12bb514f47797cd8379.setContent(html_8ea467cb631211f962ec9ae9fe3561ba);
+            
+        
+
+        marker_ae7e76c9a1c80a1597bf81b72ed33f5b.bindPopup(popup_9e4e198819dde12bb514f47797cd8379)
+        ;
+
+        
+    
+    
+                marker_ae7e76c9a1c80a1597bf81b72ed33f5b.setIcon(icon_37a87ae57e704cbb758f5574e4afce9a);
+            
+    
+            var marker_c713599337c3e946f568b4602aa03249 = L.marker(
+                [-1.2921, 36.8219],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_28566409ce9010030e085e5881d4456b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fe694cf4a3a966f1566fc06ce547381f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ef3dfe34ead7cf886cf017bd4e004e1b = $(`<div id="html_ef3dfe34ead7cf886cf017bd4e004e1b" style="width: 100.0%; height: 100.0%;"><b>U Nairobi</b><br>Projects on salinity, equity, deltas.</div>`)[0];
+                popup_fe694cf4a3a966f1566fc06ce547381f.setContent(html_ef3dfe34ead7cf886cf017bd4e004e1b);
+            
+        
+
+        marker_c713599337c3e946f568b4602aa03249.bindPopup(popup_fe694cf4a3a966f1566fc06ce547381f)
+        ;
+
+        
+    
+    
+                marker_c713599337c3e946f568b4602aa03249.setIcon(icon_28566409ce9010030e085e5881d4456b);
+            
+    
+            var marker_ac1d29c13aa22a4e6f188454472ae218 = L.marker(
+                [-33.883, 151.2],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_731e194590b5d79644e121e543ad7fed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d7dc8feb61f3ab35a233b681be3ae163 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a34c7acb746f09b86a7b4fd157ae46e = $(`<div id="html_9a34c7acb746f09b86a7b4fd157ae46e" style="width: 100.0%; height: 100.0%;"><b>UTS Sydney</b><br>WASH & climate in Pacific.</div>`)[0];
+                popup_d7dc8feb61f3ab35a233b681be3ae163.setContent(html_9a34c7acb746f09b86a7b4fd157ae46e);
+            
+        
+
+        marker_ac1d29c13aa22a4e6f188454472ae218.bindPopup(popup_d7dc8feb61f3ab35a233b681be3ae163)
+        ;
+
+        
+    
+    
+                marker_ac1d29c13aa22a4e6f188454472ae218.setIcon(icon_731e194590b5d79644e121e543ad7fed);
+            
+    
+            var marker_e6e1d0af7f1c8a9e4d7690072a28fb39 = L.marker(
+                [52.3556, 4.9135],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_5c7f4a553af0a4323a9e5ff6ba2585bb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f689cedd72c439733efda7455f96633c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c1a2f08f90a0a2a80df1b501101b16f0 = $(`<div id="html_c1a2f08f90a0a2a80df1b501101b16f0" style="width: 100.0%; height: 100.0%;"><b>VU Amsterdam</b><br>Recharge sensitivity modeling.</div>`)[0];
+                popup_f689cedd72c439733efda7455f96633c.setContent(html_c1a2f08f90a0a2a80df1b501101b16f0);
+            
+        
+
+        marker_e6e1d0af7f1c8a9e4d7690072a28fb39.bindPopup(popup_f689cedd72c439733efda7455f96633c)
+        ;
+
+        
+    
+    
+                marker_e6e1d0af7f1c8a9e4d7690072a28fb39.setIcon(icon_5c7f4a553af0a4323a9e5ff6ba2585bb);
+            
+    
+            var marker_11ae4c5c91c6c184f148af2bad906a5c = L.marker(
+                [50.126, 8.6957],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_fc2e9b2a13e82a49d96e0327e9dc2ad3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6e795bac7348a07fed8947fb899c272e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9e667d1c191311c3bf9138f8acdafe45 = $(`<div id="html_9e667d1c191311c3bf9138f8acdafe45" style="width: 100.0%; height: 100.0%;"><b>Goethe Univ</b><br>Online explorer for climate effects.</div>`)[0];
+                popup_6e795bac7348a07fed8947fb899c272e.setContent(html_9e667d1c191311c3bf9138f8acdafe45);
+            
+        
+
+        marker_11ae4c5c91c6c184f148af2bad906a5c.bindPopup(popup_6e795bac7348a07fed8947fb899c272e)
+        ;
+
+        
+    
+    
+                marker_11ae4c5c91c6c184f148af2bad906a5c.setIcon(icon_fc2e9b2a13e82a49d96e0327e9dc2ad3);
+            
+    
+            var marker_92be88bd948bf7f04b3b594ee5f40f73 = L.marker(
+                [52.4553, 13.2926],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_4f1571354b60afb790cceb8a468cfe34 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b5b4a33ce05b0bcbe35a1474578ff0cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_778bd709338642baf36a484b5916be2d = $(`<div id="html_778bd709338642baf36a484b5916be2d" style="width: 100.0%; height: 100.0%;"><b>FU Berlin</b><br>Groundwater-climate student project.</div>`)[0];
+                popup_b5b4a33ce05b0bcbe35a1474578ff0cc.setContent(html_778bd709338642baf36a484b5916be2d);
+            
+        
+
+        marker_92be88bd948bf7f04b3b594ee5f40f73.bindPopup(popup_b5b4a33ce05b0bcbe35a1474578ff0cc)
+        ;
+
+        
+    
+    
+                marker_92be88bd948bf7f04b3b594ee5f40f73.setIcon(icon_4f1571354b60afb790cceb8a468cfe34);
+            
+    
+            var marker_824d73b6ab1552e0a7343967eacf093b = L.marker(
+                [-32.9283, 151.7817],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_e4963b48e758afcfb010e1281fb89362 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_42bafd96358c3a15b09ffb2be8b3de28 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c6e225eed0fc2781b3567ab616025c9 = $(`<div id="html_9c6e225eed0fc2781b3567ab616025c9" style="width: 100.0%; height: 100.0%;"><b>Newcastle + CDU</b><br>Groundwater warming models.</div>`)[0];
+                popup_42bafd96358c3a15b09ffb2be8b3de28.setContent(html_9c6e225eed0fc2781b3567ab616025c9);
+            
+        
+
+        marker_824d73b6ab1552e0a7343967eacf093b.bindPopup(popup_42bafd96358c3a15b09ffb2be8b3de28)
+        ;
+
+        
+    
+    
+                marker_824d73b6ab1552e0a7343967eacf093b.setIcon(icon_e4963b48e758afcfb010e1281fb89362);
+            
+    
+            var marker_68c6d2ff357879eb138ce5cf61e028a5 = L.marker(
+                [52.0907, 5.1214],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_dbf393547f8d2994117235e7cd6a5242 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_806e9fa9996f51f84513f51ca8d16cf2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_352e4401ef81c4a968500366d9422315 = $(`<div id="html_352e4401ef81c4a968500366d9422315" style="width: 100.0%; height: 100.0%;"><b>Utrecht Univ</b><br>Climate water management training.</div>`)[0];
+                popup_806e9fa9996f51f84513f51ca8d16cf2.setContent(html_352e4401ef81c4a968500366d9422315);
+            
+        
+
+        marker_68c6d2ff357879eb138ce5cf61e028a5.bindPopup(popup_806e9fa9996f51f84513f51ca8d16cf2)
+        ;
+
+        
+    
+    
+                marker_68c6d2ff357879eb138ce5cf61e028a5.setIcon(icon_dbf393547f8d2994117235e7cd6a5242);
+            
+    
+            var marker_b9b1925c62c55a70bc6c816bb60f5860 = L.marker(
+                [-34.9285, 138.6007],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_23e8169f64b099362c672c963d3e3a58 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8cd7de272f5f9625605e6210196f4436 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_79ee0cd23b123f744bfaff768d9c3527 = $(`<div id="html_79ee0cd23b123f744bfaff768d9c3527" style="width: 100.0%; height: 100.0%;"><b>CSIRO & SA Unis</b><br>Drainage to recharge adaptation.</div>`)[0];
+                popup_8cd7de272f5f9625605e6210196f4436.setContent(html_79ee0cd23b123f744bfaff768d9c3527);
+            
+        
+
+        marker_b9b1925c62c55a70bc6c816bb60f5860.bindPopup(popup_8cd7de272f5f9625605e6210196f4436)
+        ;
+
+        
+    
+    
+                marker_b9b1925c62c55a70bc6c816bb60f5860.setIcon(icon_23e8169f64b099362c672c963d3e3a58);
+            
+    
+            var marker_a54bd029e12257bfb6b36ef7552b921a = L.marker(
+                [0.3476, 32.5825],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_5aaf79bfb7aab2d68fadd952a538dd31 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_50db69aef9eb6120801efb2da24495d3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9182c45632dc95ee4ead5166c185313 = $(`<div id="html_d9182c45632dc95ee4ead5166c185313" style="width: 100.0%; height: 100.0%;"><b>UPGro SSA</b><br>Unlocking the Potential of Groundwater for the Poor.</div>`)[0];
+                popup_50db69aef9eb6120801efb2da24495d3.setContent(html_d9182c45632dc95ee4ead5166c185313);
+            
+        
+
+        marker_a54bd029e12257bfb6b36ef7552b921a.bindPopup(popup_50db69aef9eb6120801efb2da24495d3)
+        ;
+
+        
+    
+    
+                marker_a54bd029e12257bfb6b36ef7552b921a.setIcon(icon_5aaf79bfb7aab2d68fadd952a538dd31);
+            
+    
+            var marker_90db877a82ba55b3a741c4b1ef5792d9 = L.marker(
+                [48.203, 16.372],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_238ba62dd34732ce2619d096b22487f6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f34536fb8e05c500afcada617a4f46be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4fc877181478306bf578654f0439e6e1 = $(`<div id="html_4fc877181478306bf578654f0439e6e1" style="width: 100.0%; height: 100.0%;"><b>G4DR (IIASA)</b><br>Groundwater for Advancing Resilience in Africa (2024–2028).</div>`)[0];
+                popup_f34536fb8e05c500afcada617a4f46be.setContent(html_4fc877181478306bf578654f0439e6e1);
+            
+        
+
+        marker_90db877a82ba55b3a741c4b1ef5792d9.bindPopup(popup_f34536fb8e05c500afcada617a4f46be)
+        ;
+
+        
+    
+    
+                marker_90db877a82ba55b3a741c4b1ef5792d9.setIcon(icon_238ba62dd34732ce2619d096b22487f6);
+            
+    
+            var marker_120b4604bac8385ed40a17464b87d89c = L.marker(
+                [49.004, 8.403],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_f0b1eaf4ea78338ad19c598b14feafe6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1e1e9a1205d9d7a1ce57b4da769056db = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_afe873188738cba6688e6ce5251b72b9 = $(`<div id="html_afe873188738cba6688e6ce5251b72b9" style="width: 100.0%; height: 100.0%;"><b>KIT Germany</b><br>Groundwater warming & water-quality implications.</div>`)[0];
+                popup_1e1e9a1205d9d7a1ce57b4da769056db.setContent(html_afe873188738cba6688e6ce5251b72b9);
+            
+        
+
+        marker_120b4604bac8385ed40a17464b87d89c.bindPopup(popup_1e1e9a1205d9d7a1ce57b4da769056db)
+        ;
+
+        
+    
+    
+                marker_120b4604bac8385ed40a17464b87d89c.setIcon(icon_f0b1eaf4ea78338ad19c598b14feafe6);
+            
+    
+            var marker_9427a5d0a8cea33bb912e78047f28700 = L.marker(
+                [0.0, 0.0],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_fa071f70c2afb133ec89f666ff95e1bc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5fa5587b3bf6e599da892e329ffb20ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2b6aa31564a3dc99f8cf4d8dd0be86a5 = $(`<div id="html_2b6aa31564a3dc99f8cf4d8dd0be86a5" style="width: 100.0%; height: 100.0%;"><b>Global Groundwater Warming Model</b><br>World-first global shallow-groundwater temperature projections.</div>`)[0];
+                popup_5fa5587b3bf6e599da892e329ffb20ed.setContent(html_2b6aa31564a3dc99f8cf4d8dd0be86a5);
+            
+        
+
+        marker_9427a5d0a8cea33bb912e78047f28700.bindPopup(popup_5fa5587b3bf6e599da892e329ffb20ed)
+        ;
+
+        
+    
+    
+                marker_9427a5d0a8cea33bb912e78047f28700.setIcon(icon_fa071f70c2afb133ec89f666ff95e1bc);
+            
+    
+            var marker_eaf530412c97498e30a82e38cfe9dab1 = L.marker(
+                [38.8977, -77.0365],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_720a6e3a6420463496b1f78347923396 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d878b1d15729781b019f847b92ca8a95 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28c2941f0b67d0b1c788fd3282ebe0b6 = $(`<div id="html_28c2941f0b67d0b1c788fd3282ebe0b6" style="width: 100.0%; height: 100.0%;"><b>USGS USA</b><br>Climate change impacts on recharge, springs, and groundwater storage.</div>`)[0];
+                popup_d878b1d15729781b019f847b92ca8a95.setContent(html_28c2941f0b67d0b1c788fd3282ebe0b6);
+            
+        
+
+        marker_eaf530412c97498e30a82e38cfe9dab1.bindPopup(popup_d878b1d15729781b019f847b92ca8a95)
+        ;
+
+        
+    
+    
+                marker_eaf530412c97498e30a82e38cfe9dab1.setIcon(icon_720a6e3a6420463496b1f78347923396);
+            
+    
+            var marker_3805453bb84cd53d79899dd2298dada2 = L.marker(
+                [50.1109, 8.6821],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_7a6e54299c701117608951b5a6660b6f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5fb6693eef1943d9034edc242485c748 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d2d84fa09a6a78b350f80639b62d08d = $(`<div id="html_4d2d84fa09a6a78b350f80639b62d08d" style="width: 100.0%; height: 100.0%;"><b>TACTIC GeoERA EU</b><br>EU research infrastructure & pilots for groundwater climate impact.</div>`)[0];
+                popup_5fb6693eef1943d9034edc242485c748.setContent(html_4d2d84fa09a6a78b350f80639b62d08d);
+            
+        
+
+        marker_3805453bb84cd53d79899dd2298dada2.bindPopup(popup_5fb6693eef1943d9034edc242485c748)
+        ;
+
+        
+    
+    
+                marker_3805453bb84cd53d79899dd2298dada2.setIcon(icon_7a6e54299c701117608951b5a6660b6f);
+            
+    
+            var marker_27c4bbb67ba8354f574d8d6c8e9ebbbd = L.marker(
+                [41.38, -70.63],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_f0576a12b6fe107753a236b0f6849932 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bdd70f9826ef84b559d81eaa98552382 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3510f6e50db49a972076bfb35ebea289 = $(`<div id="html_3510f6e50db49a972076bfb35ebea289" style="width: 100.0%; height: 100.0%;"><b>USGS Coastal Study Martha's Vineyard</b><br>Impacts of sea-level rise and changing recharge.</div>`)[0];
+                popup_bdd70f9826ef84b559d81eaa98552382.setContent(html_3510f6e50db49a972076bfb35ebea289);
+            
+        
+
+        marker_27c4bbb67ba8354f574d8d6c8e9ebbbd.bindPopup(popup_bdd70f9826ef84b559d81eaa98552382)
+        ;
+
+        
+    
+    
+                marker_27c4bbb67ba8354f574d8d6c8e9ebbbd.setIcon(icon_f0576a12b6fe107753a236b0f6849932);
+            
+    
+            var marker_3529381fe3cc69dda214df2924d6699a = L.marker(
+                [37.8715, -122.273],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_e3f6958c5ec7dd9fa485e1da63e12dc0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aaa810fff1e530757c9dfca87a2baf3f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ca7fc22a8a3b85c5d42663b07f8238d = $(`<div id="html_5ca7fc22a8a3b85c5d42663b07f8238d" style="width: 100.0%; height: 100.0%;"><b>UC Berkeley & KEMRI</b><br>Turkana Health and Genomics Project (Kenya).</div>`)[0];
+                popup_aaa810fff1e530757c9dfca87a2baf3f.setContent(html_5ca7fc22a8a3b85c5d42663b07f8238d);
+            
+        
+
+        marker_3529381fe3cc69dda214df2924d6699a.bindPopup(popup_aaa810fff1e530757c9dfca87a2baf3f)
+        ;
+
+        
+    
+    
+                marker_3529381fe3cc69dda214df2924d6699a.setIcon(icon_e3f6958c5ec7dd9fa485e1da63e12dc0);
+            
+    
+            var marker_d2a94289e4eff07caae107e72c679ea2 = L.marker(
+                [30.1043, -104.0157],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_fd453f37df65b2a4dcb905a374871a6f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_adc45df5fa21e36e68791a50f71b379e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f394b5e96c12bba8b98cfe9a28104a0 = $(`<div id="html_3f394b5e96c12bba8b98cfe9a28104a0" style="width: 100.0%; height: 100.0%;"><b>Sul Ross State Univ</b><br>West Texas Water Research Center.</div>`)[0];
+                popup_adc45df5fa21e36e68791a50f71b379e.setContent(html_3f394b5e96c12bba8b98cfe9a28104a0);
+            
+        
+
+        marker_d2a94289e4eff07caae107e72c679ea2.bindPopup(popup_adc45df5fa21e36e68791a50f71b379e)
+        ;
+
+        
+    
+    
+                marker_d2a94289e4eff07caae107e72c679ea2.setIcon(icon_fd453f37df65b2a4dcb905a374871a6f);
+            
+    
+            var marker_15e3041c709e6faf67eb616da2587744 = L.marker(
+                [38.5382, -121.7617],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_91f19659932b0e93db6b266a1acde911 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_459ed4331d6595302aae9c6a581cb4dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_780d1d0d780162d662f34523fd63277f = $(`<div id="html_780d1d0d780162d662f34523fd63277f" style="width: 100.0%; height: 100.0%;"><b>UC Davis</b><br>Nitrate pollution in groundwater under extreme weather.</div>`)[0];
+                popup_459ed4331d6595302aae9c6a581cb4dc.setContent(html_780d1d0d780162d662f34523fd63277f);
+            
+        
+
+        marker_15e3041c709e6faf67eb616da2587744.bindPopup(popup_459ed4331d6595302aae9c6a581cb4dc)
+        ;
+
+        
+    
+    
+                marker_15e3041c709e6faf67eb616da2587744.setIcon(icon_91f19659932b0e93db6b266a1acde911);
+            
+    
+            var marker_eafbf35720d2ad783c737f2adced45f5 = L.marker(
+                [30.2849, -97.7341],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_3e6ad67c9bbb4d447774609d3eac1386 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_811a96def3c2647adb576221ec3208ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b2ae3d52e4a1da54fb3fb9a2496b785f = $(`<div id="html_b2ae3d52e4a1da54fb3fb9a2496b785f" style="width: 100.0%; height: 100.0%;"><b>UT Austin</b><br>Groundwater gains in Arizona using GRACE data.</div>`)[0];
+                popup_811a96def3c2647adb576221ec3208ed.setContent(html_b2ae3d52e4a1da54fb3fb9a2496b785f);
+            
+        
+
+        marker_eafbf35720d2ad783c737f2adced45f5.bindPopup(popup_811a96def3c2647adb576221ec3208ed)
+        ;
+
+        
+    
+    
+                marker_eafbf35720d2ad783c737f2adced45f5.setIcon(icon_3e6ad67c9bbb4d447774609d3eac1386);
+            
+    
+            var marker_a6b4d0202541e32c47c816d60062409e = L.marker(
+                [38.9869, -76.9426],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_a0f40a379888e0069fb416f64c6375d0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0065fd9f61aec5893b4b9293bbb97878 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dbd2495e7de6fe0f43e08a61bf9e9079 = $(`<div id="html_dbd2495e7de6fe0f43e08a61bf9e9079" style="width: 100.0%; height: 100.0%;"><b>University of Maryland</b><br>Groundwater's role in farm adaptation to climate change.</div>`)[0];
+                popup_0065fd9f61aec5893b4b9293bbb97878.setContent(html_dbd2495e7de6fe0f43e08a61bf9e9079);
+            
+        
+
+        marker_a6b4d0202541e32c47c816d60062409e.bindPopup(popup_0065fd9f61aec5893b4b9293bbb97878)
+        ;
+
+        
+    
+    
+                marker_a6b4d0202541e32c47c816d60062409e.setIcon(icon_a0f40a379888e0069fb416f64c6375d0);
+            
+    
+            var marker_8b404ab42acf96ab6bc75ec6b396f990 = L.marker(
+                [40.8202, -96.7009],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_8fefa3ae5f59e711bf3ff9f26630a3cf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_126fa29ca5e2e5d122a01c91b4a13ada = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d458ad83f7d472d8f80a41a904805bff = $(`<div id="html_d458ad83f7d472d8f80a41a904805bff" style="width: 100.0%; height: 100.0%;"><b>University of Nebraska–Lincoln</b><br>Climate and agricultural impacts on groundwater quality.</div>`)[0];
+                popup_126fa29ca5e2e5d122a01c91b4a13ada.setContent(html_d458ad83f7d472d8f80a41a904805bff);
+            
+        
+
+        marker_8b404ab42acf96ab6bc75ec6b396f990.bindPopup(popup_126fa29ca5e2e5d122a01c91b4a13ada)
+        ;
+
+        
+    
+    
+                marker_8b404ab42acf96ab6bc75ec6b396f990.setIcon(icon_8fefa3ae5f59e711bf3ff9f26630a3cf);
+            
+    
+            var marker_0e4b58c9ffcfccab1192a4bb32f5c0b0 = L.marker(
+                [44.9727, -93.2354],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_49bbdbe18229128b9476335a09dce30a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_30fbfc0cce28a6547d25aaa245f1d085 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_823b166e143dc2ede4e8731567bd67d2 = $(`<div id="html_823b166e143dc2ede4e8731567bd67d2" style="width: 100.0%; height: 100.0%;"><b>University of Minnesota</b><br>Water and climate info for community resilience.</div>`)[0];
+                popup_30fbfc0cce28a6547d25aaa245f1d085.setContent(html_823b166e143dc2ede4e8731567bd67d2);
+            
+        
+
+        marker_0e4b58c9ffcfccab1192a4bb32f5c0b0.bindPopup(popup_30fbfc0cce28a6547d25aaa245f1d085)
+        ;
+
+        
+    
+    
+                marker_0e4b58c9ffcfccab1192a4bb32f5c0b0.setIcon(icon_49bbdbe18229128b9476335a09dce30a);
+            
+    
+            var marker_d380ca01af1abc57cb3c6ab35469d00b = L.marker(
+                [-34.922, 138.606],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_ce57c8558a9990c319443f4b51f7ec53 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bf805a919cece6c27fe448d7a8203990 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7f728213e3a794db09ab6bf3295d0380 = $(`<div id="html_7f728213e3a794db09ab6bf3295d0380" style="width: 100.0%; height: 100.0%;"><b>University of South Australia</b><br>Groundwater warming & public health impacts.</div>`)[0];
+                popup_bf805a919cece6c27fe448d7a8203990.setContent(html_7f728213e3a794db09ab6bf3295d0380);
+            
+        
+
+        marker_d380ca01af1abc57cb3c6ab35469d00b.bindPopup(popup_bf805a919cece6c27fe448d7a8203990)
+        ;
+
+        
+    
+    
+                marker_d380ca01af1abc57cb3c6ab35469d00b.setIcon(icon_ce57c8558a9990c319443f4b51f7ec53);
+            
+    
+            var marker_7c927f798519acb7837a5c5005b3e4c1 = L.marker(
+                [-33.9173, 151.2313],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_361b23c8becdfc201adac8260dd77f86 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d884d1f9cbc63dcfd4812fe2c4c75b56 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d545af3b3024a80cbeb70c4b6379f2c = $(`<div id="html_3d545af3b3024a80cbeb70c4b6379f2c" style="width: 100.0%; height: 100.0%;"><b>UNSW Australia</b><br>Groundwater recharge modeling under climate scenarios.</div>`)[0];
+                popup_d884d1f9cbc63dcfd4812fe2c4c75b56.setContent(html_3d545af3b3024a80cbeb70c4b6379f2c);
+            
+        
+
+        marker_7c927f798519acb7837a5c5005b3e4c1.bindPopup(popup_d884d1f9cbc63dcfd4812fe2c4c75b56)
+        ;
+
+        
+    
+    
+                marker_7c927f798519acb7837a5c5005b3e4c1.setIcon(icon_361b23c8becdfc201adac8260dd77f86);
+            
+    
+            var marker_b3c0207d50b3fb4979a8c45b2d7124f4 = L.marker(
+                [-32.927, 151.7765],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_2698c3d3fd42563b410e4d960fb427ed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ec2b9170ac754f1ff6e9c5169bf37659 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2fd7b6fe5608fe816c3882fc5d9a9a88 = $(`<div id="html_2fd7b6fe5608fe816c3882fc5d9a9a88" style="width: 100.0%; height: 100.0%;"><b>University of Newcastle Australia</b><br>Groundwater system and climate change modeling.</div>`)[0];
+                popup_ec2b9170ac754f1ff6e9c5169bf37659.setContent(html_2fd7b6fe5608fe816c3882fc5d9a9a88);
+            
+        
+
+        marker_b3c0207d50b3fb4979a8c45b2d7124f4.bindPopup(popup_ec2b9170ac754f1ff6e9c5169bf37659)
+        ;
+
+        
+    
+    
+                marker_b3c0207d50b3fb4979a8c45b2d7124f4.setIcon(icon_2698c3d3fd42563b410e4d960fb427ed);
+            
+    
+            var marker_3f665b9641c6c44270e8a53ef60dca0e = L.marker(
+                [33.9739, -117.3281],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_293745a8c78987a4a8350a4d95b32266 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c3bf90be388a7d9e8a6ba64f0695ae0f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c2c0279c59729e1c90ad805f143b3a3 = $(`<div id="html_6c2c0279c59729e1c90ad805f143b3a3" style="width: 100.0%; height: 100.0%;"><b>UC Riverside</b><br>Rising groundwater levels in coastal regions.</div>`)[0];
+                popup_c3bf90be388a7d9e8a6ba64f0695ae0f.setContent(html_6c2c0279c59729e1c90ad805f143b3a3);
+            
+        
+
+        marker_3f665b9641c6c44270e8a53ef60dca0e.bindPopup(popup_c3bf90be388a7d9e8a6ba64f0695ae0f)
+        ;
+
+        
+    
+    
+                marker_3f665b9641c6c44270e8a53ef60dca0e.setIcon(icon_293745a8c78987a4a8350a4d95b32266);
+            
+    
+            var marker_56c190fb1a8015ad655e6181d8934559 = L.marker(
+                [32.2319, -110.9501],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_82376ad36ae18d35b616b1c63a450321 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6b4bf84285e2c01bb06c0518380c1ffc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_57ee746fcb33a27fe04213e83df19aeb = $(`<div id="html_57ee746fcb33a27fe04213e83df19aeb" style="width: 100.0%; height: 100.0%;"><b>University of Arizona</b><br>Groundwater hydrology and climate variability.</div>`)[0];
+                popup_6b4bf84285e2c01bb06c0518380c1ffc.setContent(html_57ee746fcb33a27fe04213e83df19aeb);
+            
+        
+
+        marker_56c190fb1a8015ad655e6181d8934559.bindPopup(popup_6b4bf84285e2c01bb06c0518380c1ffc)
+        ;
+
+        
+    
+    
+                marker_56c190fb1a8015ad655e6181d8934559.setIcon(icon_82376ad36ae18d35b616b1c63a450321);
+            
+    
+            var marker_7ae77139fa97d33bc02c7fcb5be235b4 = L.marker(
+                [55.6786, 12.5775],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_35178c2c46419cbb599a6b0da84455d1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_182434a42b532c4af52648e2171737e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dbeb43f81c6d115934b165e7cd0e2fbe = $(`<div id="html_dbeb43f81c6d115934b165e7cd0e2fbe" style="width: 100.0%; height: 100.0%;"><b>University of Copenhagen</b><br>Groundwater quality and climate change effects.</div>`)[0];
+                popup_182434a42b532c4af52648e2171737e9.setContent(html_dbeb43f81c6d115934b165e7cd0e2fbe);
+            
+        
+
+        marker_7ae77139fa97d33bc02c7fcb5be235b4.bindPopup(popup_182434a42b532c4af52648e2171737e9)
+        ;
+
+        
+    
+    
+                marker_7ae77139fa97d33bc02c7fcb5be235b4.setIcon(icon_35178c2c46419cbb599a6b0da84455d1);
+            
+    
+            var marker_13466c6778aac6e82685971ec5603b40 = L.marker(
+                [-27.4975, 153.0137],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_2c9381f13c63c4ce74b3e032f6f41ff9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1f06c250439255cefd52e9617d806aa9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c7f50664b54d804a9ed1c9ea42f2b37 = $(`<div id="html_9c7f50664b54d804a9ed1c9ea42f2b37" style="width: 100.0%; height: 100.0%;"><b>University of Queensland</b><br>Groundwater resilience to climate extremes.</div>`)[0];
+                popup_1f06c250439255cefd52e9617d806aa9.setContent(html_9c7f50664b54d804a9ed1c9ea42f2b37);
+            
+        
+
+        marker_13466c6778aac6e82685971ec5603b40.bindPopup(popup_1f06c250439255cefd52e9617d806aa9)
+        ;
+
+        
+    
+    
+                marker_13466c6778aac6e82685971ec5603b40.setIcon(icon_2c9381f13c63c4ce74b3e032f6f41ff9);
+            
+    
+            var marker_e0feda252192aaf201ac0868b05c1308 = L.marker(
+                [43.0766, -89.4125],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_a2ca676c9980d104523c6e4c07fa3f92 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a4063e111320b3db1b51fd4d364d8ce4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6969f42a9ab27c8d995ee1909086d87a = $(`<div id="html_6969f42a9ab27c8d995ee1909086d87a" style="width: 100.0%; height: 100.0%;"><b>University of Wisconsin–Madison</b><br>Groundwater recharge under climate change.</div>`)[0];
+                popup_a4063e111320b3db1b51fd4d364d8ce4.setContent(html_6969f42a9ab27c8d995ee1909086d87a);
+            
+        
+
+        marker_e0feda252192aaf201ac0868b05c1308.bindPopup(popup_a4063e111320b3db1b51fd4d364d8ce4)
+        ;
+
+        
+    
+    
+                marker_e0feda252192aaf201ac0868b05c1308.setIcon(icon_a2ca676c9980d104523c6e4c07fa3f92);
+            
+    
+            var marker_7d815a318c17bcad4d1118ec623f9776 = L.marker(
+                [51.077, -114.1325],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_b5b9ff53093a776f3fa30224e72d9221 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f8a83b94b2d5baf3525f6ae83b5733e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d06f2f5b775d844a857cb3254af80706 = $(`<div id="html_d06f2f5b775d844a857cb3254af80706" style="width: 100.0%; height: 100.0%;"><b>University of Calgary</b><br>Groundwater warming & ecosystem impacts.</div>`)[0];
+                popup_f8a83b94b2d5baf3525f6ae83b5733e8.setContent(html_d06f2f5b775d844a857cb3254af80706);
+            
+        
+
+        marker_7d815a318c17bcad4d1118ec623f9776.bindPopup(popup_f8a83b94b2d5baf3525f6ae83b5733e8)
+        ;
+
+        
+    
+    
+                marker_7d815a318c17bcad4d1118ec623f9776.setIcon(icon_b5b9ff53093a776f3fa30224e72d9221);
+            
+    
+            var marker_c0e258df1f99710b65a6340429f5958e = L.marker(
+                [35.7126, 139.761],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_22955fd00343e55ea4975d47c2361298 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a8ed11eefbbde5c27cf542f451d10fef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_62c349fbbdcb43a24f2997ca1780ce13 = $(`<div id="html_62c349fbbdcb43a24f2997ca1780ce13" style="width: 100.0%; height: 100.0%;"><b>University of Tokyo</b><br>Groundwater and climate change in Asia.</div>`)[0];
+                popup_a8ed11eefbbde5c27cf542f451d10fef.setContent(html_62c349fbbdcb43a24f2997ca1780ce13);
+            
+        
+
+        marker_c0e258df1f99710b65a6340429f5958e.bindPopup(popup_a8ed11eefbbde5c27cf542f451d10fef)
+        ;
+
+        
+    
+    
+                marker_c0e258df1f99710b65a6340429f5958e.setIcon(icon_22955fd00343e55ea4975d47c2361298);
+            
+    
+            var marker_33da2010515375a4465d8a63f846e7cb = L.marker(
+                [-33.957, 18.46],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_a98260f8253c71696f613c0e67192a25 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d484740f6c2d5b8dc2c5ab0bdeba920b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_65457341a486b79ee5f64262cbce929e = $(`<div id="html_65457341a486b79ee5f64262cbce929e" style="width: 100.0%; height: 100.0%;"><b>University of Cape Town</b><br>Groundwater management in arid regions.</div>`)[0];
+                popup_d484740f6c2d5b8dc2c5ab0bdeba920b.setContent(html_65457341a486b79ee5f64262cbce929e);
+            
+        
+
+        marker_33da2010515375a4465d8a63f846e7cb.bindPopup(popup_d484740f6c2d5b8dc2c5ab0bdeba920b)
+        ;
+
+        
+    
+    
+                marker_33da2010515375a4465d8a63f846e7cb.setIcon(icon_a98260f8253c71696f613c0e67192a25);
+            
+    
+            var marker_5cba0fbc3e3ce2904df6608e35e28086 = L.marker(
+                [-23.5614, -46.73],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_5bb97e871d15ccb84b4cdc7769c75a1b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8df5b670e4b1394616ff71d04c57e784 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a8f5f1ff1413adf77bc9812c3691928 = $(`<div id="html_0a8f5f1ff1413adf77bc9812c3691928" style="width: 100.0%; height: 100.0%;"><b>University of São Paulo</b><br>Climate change impacts on groundwater in Brazil.</div>`)[0];
+                popup_8df5b670e4b1394616ff71d04c57e784.setContent(html_0a8f5f1ff1413adf77bc9812c3691928);
+            
+        
+
+        marker_5cba0fbc3e3ce2904df6608e35e28086.bindPopup(popup_8df5b670e4b1394616ff71d04c57e784)
+        ;
+
+        
+    
+    
+                marker_5cba0fbc3e3ce2904df6608e35e28086.setIcon(icon_5bb97e871d15ccb84b4cdc7769c75a1b);
+            
+    
+            var marker_bbb2a6e6e65d5d2163f6e5f21ce0c314 = L.marker(
+                [55.9444, -3.187],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_308838645664a299da8861fb0c11e08c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e11664708c7aadac89c5f8f70c2cfe37 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6e5acd9e212528614ad5c75d989284c6 = $(`<div id="html_6e5acd9e212528614ad5c75d989284c6" style="width: 100.0%; height: 100.0%;"><b>University of Edinburgh</b><br>Groundwater and climate change in the UK.</div>`)[0];
+                popup_e11664708c7aadac89c5f8f70c2cfe37.setContent(html_6e5acd9e212528614ad5c75d989284c6);
+            
+        
+
+        marker_bbb2a6e6e65d5d2163f6e5f21ce0c314.bindPopup(popup_e11664708c7aadac89c5f8f70c2cfe37)
+        ;
+
+        
+    
+    
+                marker_bbb2a6e6e65d5d2163f6e5f21ce0c314.setIcon(icon_308838645664a299da8861fb0c11e08c);
+            
+    
+            var marker_56df5143f46b2cd6f539da96f3080bab = L.marker(
+                [42.3896, -72.5301],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_486169406758985510215e211122e9b1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_377ec98c4b19b68387a7d4e01a36c108 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c28e3876f825781ac9697ae40090ee13 = $(`<div id="html_c28e3876f825781ac9697ae40090ee13" style="width: 100.0%; height: 100.0%;"><b>University of Massachusetts Amherst</b><br>Climate change, frost, and groundwater recharge modeling.</div>`)[0];
+                popup_377ec98c4b19b68387a7d4e01a36c108.setContent(html_c28e3876f825781ac9697ae40090ee13);
+            
+        
+
+        marker_56df5143f46b2cd6f539da96f3080bab.bindPopup(popup_377ec98c4b19b68387a7d4e01a36c108)
+        ;
+
+        
+    
+    
+                marker_56df5143f46b2cd6f539da96f3080bab.setIcon(icon_486169406758985510215e211122e9b1);
+            
+    
+            var marker_57357ed8b25b5503bc973a83657c3f25 = L.marker(
+                [48.21, 16.37],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_a9dc3114c17d469b65bfbceb59e80144 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a1ff9d538c11fe7a1dd5c092bc79ec21 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d0c5d5ade21052bab219318105e7a78 = $(`<div id="html_0d0c5d5ade21052bab219318105e7a78" style="width: 100.0%; height: 100.0%;"><b>University of Vienna</b><br>Global groundwater warming and ecosystem impacts.</div>`)[0];
+                popup_a1ff9d538c11fe7a1dd5c092bc79ec21.setContent(html_0d0c5d5ade21052bab219318105e7a78);
+            
+        
+
+        marker_57357ed8b25b5503bc973a83657c3f25.bindPopup(popup_a1ff9d538c11fe7a1dd5c092bc79ec21)
+        ;
+
+        
+    
+    
+                marker_57357ed8b25b5503bc973a83657c3f25.setIcon(icon_a9dc3114c17d469b65bfbceb59e80144);
+            
+    
+            var marker_712e8a972f8d7b60c2765d46666d7f0c = L.marker(
+                [33.9739, -117.3281],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_82b8c1da2bd31a44ccf63f0bcc1556b4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_98a99558aee6f42578b7c88256678e34 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_96c0adcb283b1685efe0f5b8ef2d4642 = $(`<div id="html_96c0adcb283b1685efe0f5b8ef2d4642" style="width: 100.0%; height: 100.0%;"><b>UC Riverside Workshop</b><br>SC Groundwater & Climate Change Workshop.</div>`)[0];
+                popup_98a99558aee6f42578b7c88256678e34.setContent(html_96c0adcb283b1685efe0f5b8ef2d4642);
+            
+        
+
+        marker_712e8a972f8d7b60c2765d46666d7f0c.bindPopup(popup_98a99558aee6f42578b7c88256678e34)
+        ;
+
+        
+    
+    
+                marker_712e8a972f8d7b60c2765d46666d7f0c.setIcon(icon_82b8c1da2bd31a44ccf63f0bcc1556b4);
+            
+    
+            var marker_433683890a60d0e7e8a3a8d5f4fcd9a6 = L.marker(
+                [50.126, 8.6957],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_af98934747e7fd2b7a5e19f0252fa3b2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_517f0d51702b15bf6aa9d5ee0978e8df = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf588d73d20454e2e221851d8380983a = $(`<div id="html_cf588d73d20454e2e221851d8380983a" style="width: 100.0%; height: 100.0%;"><b>Goethe University Frankfurt – Additional</b><br>Climate-groundwater recharge online explorer.</div>`)[0];
+                popup_517f0d51702b15bf6aa9d5ee0978e8df.setContent(html_cf588d73d20454e2e221851d8380983a);
+            
+        
+
+        marker_433683890a60d0e7e8a3a8d5f4fcd9a6.bindPopup(popup_517f0d51702b15bf6aa9d5ee0978e8df)
+        ;
+
+        
+    
+    
+                marker_433683890a60d0e7e8a3a8d5f4fcd9a6.setIcon(icon_af98934747e7fd2b7a5e19f0252fa3b2);
+            
+    
+            var marker_64e6f546398c98fcbee293b8305cc4cf = L.marker(
+                [-23.5614, -46.73],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_b8d701b16a4b5d2c1317bae0e22ba857 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4d9b67f461edc8294ade54e9cc5b0b42 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_69dc34b7cb9382d9b62ea0c2fa86096f = $(`<div id="html_69dc34b7cb9382d9b62ea0c2fa86096f" style="width: 100.0%; height: 100.0%;"><b>University of São Paulo – Additional</b><br>GIS-based groundwater recharge models.</div>`)[0];
+                popup_4d9b67f461edc8294ade54e9cc5b0b42.setContent(html_69dc34b7cb9382d9b62ea0c2fa86096f);
+            
+        
+
+        marker_64e6f546398c98fcbee293b8305cc4cf.bindPopup(popup_4d9b67f461edc8294ade54e9cc5b0b42)
+        ;
+
+        
+    
+    
+                marker_64e6f546398c98fcbee293b8305cc4cf.setIcon(icon_b8d701b16a4b5d2c1317bae0e22ba857);
+            
+    
+            var marker_ad5bd70a126d63adbfc4cec4809a7340 = L.marker(
+                [42.3896, -72.5301],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_5e6f3940105dc627acd37b6982a818cc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d237b915faabc1791bebeba676c5e839 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_77380d0133a6d71cfd6d4c618ad337ef = $(`<div id="html_77380d0133a6d71cfd6d4c618ad337ef" style="width: 100.0%; height: 100.0%;"><b>University of Massachusetts Amherst – Additional</b><br>Frost & recharge modeling repeat project.</div>`)[0];
+                popup_d237b915faabc1791bebeba676c5e839.setContent(html_77380d0133a6d71cfd6d4c618ad337ef);
+            
+        
+
+        marker_ad5bd70a126d63adbfc4cec4809a7340.bindPopup(popup_d237b915faabc1791bebeba676c5e839)
+        ;
+
+        
+    
+    
+                marker_ad5bd70a126d63adbfc4cec4809a7340.setIcon(icon_5e6f3940105dc627acd37b6982a818cc);
+            
+    
+            var marker_979541f1040053bf454ccc8b3479228d = L.marker(
+                [33.9739, -117.3281],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_3527c4ffc23f32f04d281bb668a9f37c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6c9b8af757f97c202ca9386d1383f882 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_434350c50c47908aee8b03a97f3fa140 = $(`<div id="html_434350c50c47908aee8b03a97f3fa140" style="width: 100.0%; height: 100.0%;"><b>UC Riverside Workshop – Additional</b><br>Additional SC Groundwater & Climate Change Workshop.</div>`)[0];
+                popup_6c9b8af757f97c202ca9386d1383f882.setContent(html_434350c50c47908aee8b03a97f3fa140);
+            
+        
+
+        marker_979541f1040053bf454ccc8b3479228d.bindPopup(popup_6c9b8af757f97c202ca9386d1383f882)
+        ;
+
+        
+    
+    
+                marker_979541f1040053bf454ccc8b3479228d.setIcon(icon_3527c4ffc23f32f04d281bb668a9f37c);
+            
+    
+            var marker_230b5c1d69bc2e6bfc06059f98946b9a = L.marker(
+                [-23.5614, -46.73],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_65565c531041eeec3d29d9c4b882d6ff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6667b843f096561a011b67a415aad998 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0fce5e27070aac938f35d764f899752f = $(`<div id="html_0fce5e27070aac938f35d764f899752f" style="width: 100.0%; height: 100.0%;"><b>University of São Paulo – Final</b><br>Repeated study on aquifer recharge under climate change.</div>`)[0];
+                popup_6667b843f096561a011b67a415aad998.setContent(html_0fce5e27070aac938f35d764f899752f);
+            
+        
+
+        marker_230b5c1d69bc2e6bfc06059f98946b9a.bindPopup(popup_6667b843f096561a011b67a415aad998)
+        ;
+
+        
+    
+    
+                marker_230b5c1d69bc2e6bfc06059f98946b9a.setIcon(icon_65565c531041eeec3d29d9c4b882d6ff);
+            
+    
+            var marker_1f74645af06e816043151de51e2a159f = L.marker(
+                [52.00861, 4.35694],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_3919f5523bbe3e65e70d55fd7f22c907 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f7f2fd26632b0cca684688503fe175d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b647cb57a70b0216807c4af1586644c9 = $(`<div id="html_b647cb57a70b0216807c4af1586644c9" style="width: 100.0%; height: 100.0%;"><b>GroundwatCH (Erasmus Mundus)</b><br>Joint Master's Programme in Groundwater and Global Change – Impacts and Adaptation. Consortium: Instituto Superior Técnico (Portugal), IHE Delft (Netherlands), TU Dresden (Germany).</div>`)[0];
+                popup_f7f2fd26632b0cca684688503fe175d5.setContent(html_b647cb57a70b0216807c4af1586644c9);
+            
+        
+
+        marker_1f74645af06e816043151de51e2a159f.bindPopup(popup_f7f2fd26632b0cca684688503fe175d5)
+        ;
+
+        
+    
+    
+                marker_1f74645af06e816043151de51e2a159f.setIcon(icon_3919f5523bbe3e65e70d55fd7f22c907);
+            
+    
+            var marker_6a511189c0214a496a1de8aa43cefd03 = L.marker(
+                [33.9739, -117.3281],
+                {
+}
+            ).addTo(marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619);
+        
+    
+            var icon_4036d99268079d0c50c35a651fcdb4c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_73b5f58be82fec3235df731b7a1165ad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b7883decaa80db2f914c5c4220cbcc1 = $(`<div id="html_4b7883decaa80db2f914c5c4220cbcc1" style="width: 100.0%; height: 100.0%;"><b>UC Riverside Workshop – Final</b><br>Workshop linking groundwater and climate change globally.</div>`)[0];
+                popup_73b5f58be82fec3235df731b7a1165ad.setContent(html_4b7883decaa80db2f914c5c4220cbcc1);
+            
+        
+
+        marker_6a511189c0214a496a1de8aa43cefd03.bindPopup(popup_73b5f58be82fec3235df731b7a1165ad)
+        ;
+
+        
+    
+    
+                marker_6a511189c0214a496a1de8aa43cefd03.setIcon(icon_4036d99268079d0c50c35a651fcdb4c8);
+            
+    
+            marker_cluster_1f6d49d2d905b1f43bf3d76c520b4619.addTo(map_084c5f9d51b4fdfecb49f0c4af1fe06d);
+        
+</script>
+</html>
